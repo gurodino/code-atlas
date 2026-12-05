@@ -1,0 +1,30 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "code-atlas",
+  "displayName": "Code Atlas",
+  "version": "1.0.0",
+  "description": "Interactive codebase dependency graphs, PR blast-radius analysis, onboarding code tours, and architecture scorecards.",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Run /atlas-map to generate an interactive dependency graph of this repository",
+    "Run /blast-radius to check the downstream impact and risk of my current git changes",
+    "Run /code-tour to walk me through how requests flow through this codebase"
+  ],
+  "author": {
+    "name": "gurodino",
+    "url": "https://github.com/gurodino"
+  },
+  "homepage": "https://github.com/gurodino/code-atlas",
+  "repository": "https://github.com/gurodino/code-atlas",
+  "license": "Apache-2.0",
+  "keywords": [
+    "architecture",
+    "codebase-visualizer",
+    "dependency-graph",
+    "blast-radius",
+    "code-review",
+    "onboarding",
+    "generative-ui",
+    "skills"
+  ]
+}

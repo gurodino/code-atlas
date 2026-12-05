@@ -1,0 +1,8 @@
+# GitHub Sponsors & Funding Configuration
+# Enables the "Sponsor" button on https://github.com/gurodino/code-atlas
+github: [gurodino]
+# Optional additional payout platforms (uncomment after creating accounts):
+# polar: gurodino
+# buy_me_a_coffee: gurodino
+# ko_fi: gurodino
+# custom: ["https://github.com/gurodino/code-atlas/blob/main/COMMERCIAL.md"]

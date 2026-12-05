@@ -1,0 +1,149 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 620" width="1200" height="620" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="620" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#070B19"/>
+      <stop offset="50%" stop-color="#0F172A"/>
+      <stop offset="100%" stop-color="#090D1E"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#818CF8"/>
+    </linearGradient>
+    <radialGradient id="glow1" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow2" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#34D399" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#34D399" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="1200" height="620" rx="24" fill="url(#bg)"/>
+  <rect x="1" y="1" width="1198" height="618" rx="23" stroke="#334155" stroke-opacity="0.6" stroke-width="2"/>
+
+  <!-- Ambient glows -->
+  <circle cx="420" cy="330" r="260" fill="url(#glow1)"/>
+  <circle cx="960" cy="210" r="190" fill="url(#glow2)"/>
+
+  <!-- Top App Header Bar -->
+  <rect x="28" y="24" width="1144" height="56" rx="14" fill="#11182B" stroke="#334155" stroke-opacity="0.7"/>
+  <circle cx="56" cy="52" r="7" fill="#FB7185"/>
+  <circle cx="78" cy="52" r="7" fill="#FBBF24"/>
+  <circle cx="100" cy="52" r="7" fill="#34D399"/>
+  <circle cx="136" cy="52" r="8" fill="url(#accent)"/>
+  <text x="154" y="57" fill="#F8FAFC" font-family="Inter, -apple-system, Segoe UI, sans-serif" font-size="16" font-weight="700">Code Atlas · Interactive Architecture &amp; Blast-Radius Suite</text>
+
+  <!-- Filter Pills -->
+  <rect x="690" y="37" width="58" height="30" rx="15" fill="#38BDF8"/>
+  <text x="710" y="56" fill="#0B1020" font-family="Inter, sans-serif" font-size="12" font-weight="700">All</text>
+  <rect x="756" y="37" width="68" height="30" rx="15" fill="#1E293B" stroke="#334155"/>
+  <text x="774" y="56" fill="#CBD5E1" font-family="Inter, sans-serif" font-size="12">Hubs</text>
+  <rect x="832" y="37" width="88" height="30" rx="15" fill="#1E293B" stroke="#334155"/>
+  <text x="849" y="56" fill="#CBD5E1" font-family="Inter, sans-serif" font-size="12">Hotspots</text>
+  <rect x="928" y="37" width="76" height="30" rx="15" fill="#1E293B" stroke="#FB7185" stroke-opacity="0.6"/>
+  <text x="946" y="56" fill="#FDA4AF" font-family="Inter, sans-serif" font-size="12">Cycles</text>
+  <rect x="1014" y="37" width="140" height="30" rx="15" fill="#1E1B4B" stroke="#818CF8"/>
+  <text x="1032" y="56" fill="#C7D2FE" font-family="Inter, sans-serif" font-size="12" font-weight="600">&lt;agent-embed&gt;</text>
+
+  <!-- Left Main Canvas: Force-Directed Dependency Graph -->
+  <rect x="28" y="96" width="760" height="496" rx="16" fill="#0B1120" stroke="#334155" stroke-opacity="0.65"/>
+
+  <!-- Graph Edges -->
+  <g stroke="#475569" stroke-width="2" opacity="0.75">
+    <line x1="395" y1="315" x2="220" y2="195"/>
+    <line x1="395" y1="315" x2="570" y2="185"/>
+    <line x1="395" y1="315" x2="605" y2="365"/>
+    <line x1="395" y1="315" x2="255" y2="445"/>
+    <line x1="395" y1="315" x2="430" y2="495"/>
+    <line x1="220" y1="195" x2="125" y2="285"/>
+    <line x1="220" y1="195" x2="310" y2="145"/>
+    <line x1="570" y1="185" x2="685" y2="235"/>
+    <line x1="605" y1="365" x2="695" y2="455"/>
+    <line x1="255" y1="445" x2="135" y2="480"/>
+  </g>
+  <!-- Highlighted Blast-Radius Active Edges -->
+  <g stroke="#38BDF8" stroke-width="3">
+    <line x1="395" y1="315" x2="570" y2="185"/>
+    <line x1="395" y1="315" x2="220" y2="195"/>
+  </g>
+  <!-- Highlighted Cycle Edge -->
+  <path d="M570 185 Q625 275 605 365" stroke="#FB7185" stroke-width="2.8" stroke-dasharray="6 5" fill="none"/>
+
+  <!-- Satellite Nodes -->
+  <circle cx="125" cy="285" r="11" fill="#34D399"/>
+  <text x="142" y="289" fill="#CBD5E1" font-family="Inter, sans-serif" font-size="12">auth_middleware.ts</text>
+
+  <circle cx="310" cy="145" r="12" fill="#A78BFA"/>
+  <text x="328" y="149" fill="#CBD5E1" font-family="Inter, sans-serif" font-size="12">schema.py</text>
+
+  <circle cx="220" cy="195" r="17" fill="#38BDF8" stroke="#E0F2FE" stroke-width="2.5"/>
+  <text x="243" y="199" fill="#F8FAFC" font-family="Inter, sans-serif" font-size="13" font-weight="600">api_router.ts (in:14)</text>
+
+  <circle cx="570" cy="185" r="16" fill="#FB7185" stroke="#FFE4E6" stroke-width="2.5"/>
+  <text x="592" y="189" fill="#FDA4AF" font-family="Inter, sans-serif" font-size="13" font-weight="600">billing_service.py</text>
+
+  <circle cx="685" cy="235" r="10" fill="#FBBF24"/>
+  <text x="635" y="262" fill="#CBD5E1" font-family="Inter, sans-serif" font-size="11.5">stripe_webhook.py</text>
+
+  <circle cx="605" cy="365" r="15" fill="#FB7185" stroke="#FFE4E6" stroke-width="2"/>
+  <text x="626" y="369" fill="#FDA4AF" font-family="Inter, sans-serif" font-size="12.5" font-weight="600">invoice_worker.py</text>
+
+  <circle cx="695" cy="455" r="10" fill="#34D399"/>
+  <text x="630" y="482" fill="#CBD5E1" font-family="Inter, sans-serif" font-size="11.5">mailer.go</text>
+
+  <circle cx="255" cy="445" r="14" fill="#34D399"/>
+  <text x="275" y="449" fill="#E2E8F0" font-family="Inter, sans-serif" font-size="12.5">query_planner.rs</text>
+
+  <circle cx="135" cy="480" r="10" fill="#A78BFA"/>
+  <text x="95" y="506" fill="#CBD5E1" font-family="Inter, sans-serif" font-size="11.5">cache_store.rs</text>
+
+  <circle cx="430" cy="495" r="12" fill="#FBBF24"/>
+  <text x="448" y="499" fill="#E2E8F0" font-family="Inter, sans-serif" font-size="12">telemetry.ts</text>
+
+  <!-- Central Selected Hub -->
+  <circle cx="395" cy="315" r="26" fill="url(#accent)" stroke="#FFFFFF" stroke-width="3.5"/>
+  <text x="430" y="312" fill="#FFFFFF" font-family="Inter, sans-serif" font-size="14" font-weight="700">core/engine.py</text>
+  <text x="430" y="330" fill="#38BDF8" font-family="Inter, sans-serif" font-size="12" font-weight="600">Hub · PageRank #1 · Hotspot 84.2</text>
+
+  <!-- Bottom Legend Overlay -->
+  <rect x="46" y="536" width="470" height="38" rx="10" fill="#11182B" stroke="#334155"/>
+  <circle cx="68" cy="555" r="6" fill="#38BDF8"/><text x="80" y="559" fill="#CBD5E1" font-family="Inter, sans-serif" font-size="11.5">/atlas-map</text>
+  <circle cx="168" cy="555" r="6" fill="#FBbf24"/><text x="180" y="559" fill="#CBD5E1" font-family="Inter, sans-serif" font-size="11.5">/blast-radius</text>
+  <circle cx="284" cy="555" r="6" fill="#A78BFA"/><text x="296" y="559" fill="#CBD5E1" font-family="Inter, sans-serif" font-size="11.5">/code-tour</text>
+  <circle cx="388" cy="555" r="6" fill="#34D399"/><text x="400" y="559" fill="#CBD5E1" font-family="Inter, sans-serif" font-size="11.5">/arch-health</text>
+
+  <!-- Right Column Cards -->
+  <!-- Card 1: Architecture Health -->
+  <rect x="806" y="96" width="366" height="156" rx="16" fill="#11182B" stroke="#334155" stroke-opacity="0.7"/>
+  <rect x="826" y="118" width="68" height="68" rx="16" fill="#064E3B" stroke="#34D399" stroke-width="2.5"/>
+  <text x="842" y="162" fill="#34D399" font-family="Inter, sans-serif" font-size="28" font-weight="800">A+</text>
+  <text x="910" y="136" fill="#94A3B8" font-family="Inter, sans-serif" font-size="11.5" font-weight="600">ARCHITECTURE HEALTH</text>
+  <text x="910" y="162" fill="#F8FAFC" font-family="Inter, sans-serif" font-size="22" font-weight="800">96 / 100</text>
+  <text x="910" y="182" fill="#34D399" font-family="Inter, sans-serif" font-size="12">Zero God-files · 100% Acyclic Core</text>
+  <rect x="826" y="206" width="326" height="8" rx="4" fill="#1E293B"/>
+  <rect x="826" y="206" width="312" height="8" rx="4" fill="#34D399"/>
+  <text x="826" y="234" fill="#94A3B8" font-family="Inter, sans-serif" font-size="11.5">5-Dimension Static Audit · Python · TS/JS · Go · Rust · JVM</text>
+
+  <!-- Card 2: PR Blast Radius -->
+  <rect x="806" y="268" width="366" height="162" rx="16" fill="#11182B" stroke="#334155" stroke-opacity="0.7"/>
+  <text x="826" y="296" fill="#94A3B8" font-family="Inter, sans-serif" font-size="11.5" font-weight="700">PR BLAST-RADIUS &amp; PRE-MERGE GATE</text>
+  <rect x="826" y="310" width="102" height="64" rx="10" fill="#1E293B"/>
+  <text x="838" y="332" fill="#94A3B8" font-family="Inter, sans-serif" font-size="11">1-Hop Direct</text>
+  <text x="838" y="360" fill="#38BDF8" font-family="Inter, sans-serif" font-size="22" font-weight="800">6 files</text>
+  <rect x="938" y="310" width="102" height="64" rx="10" fill="#1E293B"/>
+  <text x="950" y="332" fill="#94A3B8" font-family="Inter, sans-serif" font-size="11">2+ Transitive</text>
+  <text x="950" y="360" fill="#A78BFA" font-family="Inter, sans-serif" font-size="22" font-weight="800">14 files</text>
+  <rect x="1050" y="310" width="102" height="64" rx="10" fill="#064E3B"/>
+  <text x="1062" y="332" fill="#6EE7B7" font-family="Inter, sans-serif" font-size="11">Secret Leaks</text>
+  <text x="1062" y="360" fill="#34D399" font-family="Inter, sans-serif" font-size="22" font-weight="800">0</text>
+  <text x="826" y="405" fill="#CBD5E1" font-family="Inter, sans-serif" font-size="12">✓ 8 impacted test suites auto-selected · 0 hallucinated deps</text>
+
+  <!-- Card 3: One-Line Install -->
+  <rect x="806" y="446" width="366" height="146" rx="16" fill="#11182B" stroke="#818CF8" stroke-opacity="0.5"/>
+  <text x="826" y="474" fill="#C7D2FE" font-family="Inter, sans-serif" font-size="11.5" font-weight="700">1-COMMAND INSTALL (ANTIGRAVITY + MULTI-AGENT)</text>
+  <rect x="826" y="488" width="326" height="36" rx="8" fill="#070B19" stroke="#334155"/>
+  <text x="838" y="511" fill="#38BDF8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12">$ agy plugin install https://github.com/gurodino/code-atlas</text>
+  <rect x="826" y="534" width="326" height="36" rx="8" fill="#070B19" stroke="#334155"/>
+  <text x="838" y="557" fill="#34D399" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12">$ npx skills add gurodino/code-atlas</text>
+</svg>
