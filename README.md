@@ -12,8 +12,9 @@
 [![Antigravity Plugin v1](https://img.shields.io/badge/Antigravity-Native_Plugin_v1-38bdf8)](https://antigravity.google/docs/plugins/)
 [![Zero Dependencies](https://img.shields.io/badge/Python_3.10+-Zero_Dependencies-34d399)](https://github.com/gurodino/code-atlas)
 [![License: Apache-2.0](https://img.shields.io/badge/License-Apache_2.0-818cf8)](./LICENSE)
+[![Sponsor](https://img.shields.io/badge/Sponsor-%E2%9D%A4-ea4aaa?logo=githubsponsors)](https://github.com/sponsors/gurodino)
 
-[**English**](./README.md) · [**한국어 문서 (Korean)**](./README.ko.md) · [**Pro & Enterprise**](./COMMERCIAL.md)
+[**English**](./README.md) · [**한국어 문서 (Korean)**](./README.ko.md) · [**Pro & Enterprise**](./COMMERCIAL.md) · [**Companion: Skill Forge**](https://github.com/gurodino/skill-forge)
 
 <br />
 
